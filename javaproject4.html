@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="car"></p>
+    <button onclick="newname()">change name</button>
+
+    <p id="phone"></p>
+    <button onclick="newphone()">change phone</button>
+
+    <p id="mail"></p>
+    <button onclick="newnmail()">change email</button>
+    
+    <p id="gen"></p>
+    <button onclick="newgen()">change gender</button>
+
+
+    <script>
+
+    
+
+
+
+    var TamzidDitails = {
+        "name": "Kazi Tamzid Hossain",
+        "phone": "+011235543",
+        "email": "random@gamil.com",
+        "grade": "9th",
+        "gender": "Male",
+        "school": "N/A",
+        "timezone": "Asian"
+
+        
+
+    }
+    document.getElementById("car").innerHTML = TamzidDitails.name 
+    document.getElementById("phone").innerHTML = TamzidDitails.phone
+    document.getElementById("mail").innerHTML = TamzidDitails.email
+    document.getElementById("gen").innerHTML = TamzidDitails.gender
+
+
+
+        function newname() {
+                var newName = prompt("Enter new name:")
+                TamzidDitails.name = newName
+                document.getElementById("car").innerHTML = TamzidDitails.name
+            }
+
+        function newphone() {
+                var newphone = prompt("Enter new phone:")
+                TamzidDitails.phone = newphone
+                document.getElementById("phone").innerHTML = TamzidDitails.phone
+            }
+
+        function newmail() {
+                var newmail = prompt("Enter new email:")
+                TamzidDitails.email = newmail
+                document.getElementById("mail").innerHTML = TamzidDitails.email
+            }
+
+        function newgen() {
+                var newgen = prompt("Enter new gender:")
+                TamzidDitails.gender = newgen
+                document.getElementById("gen").innerHTML = TamzidDitails.gender
+            }
+
+    </script>
+</body>
+</html>
+
